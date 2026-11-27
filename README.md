@@ -9,7 +9,7 @@ I'm passionate about building meaningful technology, exploring how systems work,
 
 Beyond coding, I'm fascinated by science, emerging technologies, 3D concepts, gaming, and the possibilities of engineering. I'm always experimenting, learning, and building something new.
 
-### Let's connect! 🌐
+### Let's connect! 
 
 [<img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717.svg?style=for-the-badge&logo=github&logoColor=white" />](https://github.com/nastylex)
 [<img alt="X" src="https://img.shields.io/badge/X-000000.svg?style=for-the-badge&logo=x&logoColor=white" />](https://x.com/lakerleslie3)
