@@ -3,7 +3,7 @@
 
 I'm **[NastyLex](https://github.com/nastylex)**, a software developer, technology enthusiast, and builder from Uganda 🇺🇬.
 
-I'm the founder and developer behind **AERION**, where I explore, design, and build technology projects focused on software engineering, networking, cybersecurity, and innovative digital solutions. My work includes projects such as **AERION Sentinel**, a network monitoring and discovery platform, alongside other experimental and practical software solutions.
+I'm the founder and developer behind **AERION Foundation**, where I explore, design, and build technology projects focused on software engineering, networking, cybersecurity, and innovative digital solutions. My work includes projects such as **AERION Sentinel**, a network monitoring and discovery platform, alongside other experimental and practical software solutions.
 
 I'm passionate about building meaningful technology, exploring how systems work, and turning ideas into functional products. I enjoy working with web technologies, Linux environments, automation, networking tools, and modern software development ecosystems.
 
