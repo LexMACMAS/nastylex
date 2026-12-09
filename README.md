@@ -1,7 +1,7 @@
 ### Hi there! <img src="https://emojis.slackmojis.com/emojis/images/1536351075/4594/blob-wave.gif" width="25"/>
 
 
-I'm **[NastyLex](https://github.com/nastylex)**, a software developer, technology enthusiast, and builder from Uganda .
+I'm **[NastyLex](https://github.com/nastylex)**, a software developer , technology enthusiast, and builder from Uganda .
 
 I'm the founder and developer behind **AERION Foundation**, where I explore, design, and build technology projects focused on software engineering, networking, cybersecurity, and innovative digital solutions. My work includes projects such as **AERION Sentinel**, a network monitoring and discovery platform, alongside other experimental and practical software solutions.
 
